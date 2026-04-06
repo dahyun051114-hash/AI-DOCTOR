@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메디컬 가이드 - 스마트 문진 분석 시스템</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🩺 스마트 문진 분석기</h1>
+            <p class="subtitle">보건의료정보 기반의 정밀 문진 시스템입니다.</p>
+        </div>
+
+        <div id="input-section">
+            <label for="userSymptom" class="input-label">현재 증상을 간단히 입력해 주세요.</label>
+            <textarea id="userSymptom" placeholder="예: 어제 저녁부터 명치 부근이 답답하고 아파요."></textarea>
+            <button class="main-btn" onclick="startConsultation()">문진 시작하기</button>
+        </div>
+
+        <div id="chat-section" style="display: none;">
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            
+            <div id="question-card" class="fortune-item question-card">
+                <h3 id="question-title">🔍 추가 확인 사항</h3>
+                <p id="question-text">증상을 분석하여 질문을 생성 중입니다...</p>
+                
+                <div id="answer-options" class="button-group"></div>
+            </div>
+        </div>
+
+        <div id="result-section" style="display: none;">
+            <div id="loader" class="loader">임상 데이터를 최종 분석 중입니다...</div>
+            <div id="fortune-container">
+                <div id="comment"></div>
+                <button id="next-btn" class="sub-btn" onclick="generateHealthCard()">디지털 처방전 발급</button>
+            </div>
+        </div>
+
+        <div id="talisman-section" style="display: none;">
+            <canvas id="talismanCanvas"></canvas>
+            <p class="legal-notice">* 본 분석은 정보 제공용이며, 의학적 진단을 대신할 수 없습니다. 반드시 의료기관을 방문하십시오.</p>
+            <button class="reset-btn" onclick="location.reload()">새로운 문진 시작</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

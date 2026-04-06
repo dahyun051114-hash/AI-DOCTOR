@@ -1,0 +1,107 @@
+/* [1] 기본 폰트 및 배경 */
+body {
+    background-color: #f0f4f8; 
+    font-family: 'Pretendard', -apple-system, sans-serif;
+    display: flex; justify-content: center; align-items: center;
+    min-height: 100vh; margin: 0; color: #333;
+}
+
+.container {
+    background: #ffffff; padding: 40px; border-radius: 28px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    width: 90%; max-width: 500px; text-align: center;
+}
+
+/* [2] 헤더 스타일 */
+h1 { color: #1976d2; font-size: 1.7em; margin-bottom: 8px; letter-spacing: -0.5px; }
+.subtitle { color: #78909c; font-size: 0.9em; margin-bottom: 30px; line-height: 1.4; }
+
+/* [3] 입력창 스타일 */
+.input-label { display: block; text-align: left; font-weight: 700; margin-bottom: 10px; color: #455a64; font-size: 0.95em; }
+textarea {
+    width: 100%; height: 150px; padding: 18px;
+    border: 2px solid #eceff1; border-radius: 16px;
+    margin-bottom: 24px; box-sizing: border-box; resize: none;
+    font-size: 1em; line-height: 1.6; outline: none; transition: 0.3s;
+    background-color: #fafbfc;
+}
+textarea:focus { border-color: #1976d2; background-color: #fff; box-shadow: 0 0 12px rgba(25, 118, 210, 0.08); }
+
+/* [4] 버튼 및 진행바 (문진 전용 추가) */
+.progress-container {
+    width: 100%; height: 10px; background: #eef2f6;
+    border-radius: 10px; margin-bottom: 25px; overflow: hidden;
+}
+.progress-bar {
+    width: 33%; height: 100%; background: #1976d2;
+    transition: width 0.5s ease;
+}
+
+.button-group {
+    display: flex; flex-direction: column; gap: 12px; margin-top: 15px;
+}
+
+.opt-btn {
+    background: #f8faff; border: 2px solid #e3f2fd; color: #1976d2;
+    padding: 16px; border-radius: 14px; text-align: left;
+    font-size: 1em; font-weight: 600; cursor: pointer; transition: 0.2s;
+}
+.opt-btn:hover {
+    background: #1976d2; color: white; transform: translateX(5px);
+}
+
+button {
+    width: 100%; padding: 16px; border: none; border-radius: 14px;
+    font-size: 1.1em; font-weight: 700; cursor: pointer; transition: 0.2s;
+}
+
+.main-btn { background: #1976d2; color: white; box-shadow: 0 4px 12px rgba(25, 118, 210, 0.2); }
+.main-btn:hover { background: #1565c0; transform: translateY(-1px); }
+
+.sub-btn { background: #e3f2fd; color: #1976d2; margin-top: 20px; border: 1px solid #bbdefb; }
+.reset-btn { background: #f5f5f5; color: #78909c; margin-top: 20px; font-size: 0.9em; }
+
+/* [5] 카드형 결과 스타일 */
+.fortune-item {
+    margin: 20px 0; padding: 25px; border-radius: 20px; 
+    text-align: left; box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    line-height: 1.7; animation: slideUp 0.4s ease-out;
+}
+
+.fortune-item h3 {
+    font-size: 1.3em; font-weight: 800; margin: 0 0 15px 0; 
+    display: flex; align-items: center; letter-spacing: -0.5px;
+    padding-bottom: 8px;
+}
+
+.fortune-item div, .fortune-item ul { font-size: 1.05em; line-height: 1.8; color: #444; }
+.fortune-item ul { padding-left: 20px; margin: 0; }
+
+/* --- 섹션별 컬러 디자인 --- */
+.dept-card { background: #f0f7ff; border-left: 10px solid #1976d2; }
+.dept-card h3 { color: #0d47a1; border-bottom: 2px solid rgba(25, 118, 210, 0.2); }
+
+.care-card { background: #f9fdf4; border-left: 10px solid #43a047; }
+.care-card h3 { color: #1b5e20; border-bottom: 2px solid rgba(67, 160, 71, 0.2); }
+
+.warning-card { background: #fff8f8; border-left: 10px solid #e53935; }
+.warning-card h3 { color: #b71c1c; border-bottom: 2px solid rgba(229, 57, 53, 0.2); }
+
+.question-card { background: #ffffff; border-top: 6px solid #1976d2; }
+
+.map-card { background: #ffffff !important; border: 1px solid #e3f2fd; border-left: 10px solid #1976d2 !important; }
+
+/* [6] 기타 요소 */
+.loader { color: #1976d2; font-weight: 700; padding: 30px; font-size: 1.1em; }
+.legal-notice { color: #b0bec5; font-size: 0.8em; margin-top: 25px; line-height: 1.5; }
+
+canvas {
+    max-width: 100%; height: auto; margin-top: 15px;
+    border-radius: 20px; border: 1px solid #e0e0e0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
